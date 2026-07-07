@@ -169,7 +169,7 @@ params = {
 | Model | Validation Log RMSE | Result |
 |---|---|---|
 | LightGBM (Champion) | 0.4824 | ✅ Selected |
-| XGBoost (Challenger) | 0.4824 | |
+| XGBoost (Challenger) | 0.4826 | |
 
 ### Feature Importance
 
