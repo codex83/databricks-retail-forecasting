@@ -1,8 +1,6 @@
 # Databricks Retail Forecasting
 
-> Predicting daily grocery sales across 54 stores and 4,100 products — built on Apache Spark, Delta Lake, MLflow, and Databricks Model Serving.
-
-**125M+ transactions** · **16-day forecast horizon** · **Live A/B tested endpoint** · **Kaggle submission**
+**125M+ transactions** · **54 stores** · **4,100 products** · **16-day forecast horizon** · **Live A/B tested endpoint**
 
 ---
 
