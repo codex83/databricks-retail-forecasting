@@ -60,6 +60,25 @@ Model Serving      ──  Live REST endpoint · 80/20 A/B traffic split
 
 ---
 
+## Dataset
+
+Source: [Corporación Favorita Grocery Sales Forecasting — Kaggle](https://www.kaggle.com/competitions/favorita-grocery-sales-forecasting)
+
+| File | Rows | Description |
+|---|---|---|
+| `train.csv` | 125.5M | Daily unit sales per store-product pair (2013–2017) |
+| `test.csv` | 3.37M | Store-product pairs to forecast (Aug 16–31, 2017) |
+| `stores.csv` | 54 | Store metadata — city, state, type, cluster |
+| `items.csv` | 4,100 | Product metadata — family, class, perishable flag |
+| `oil.csv` | 1,218 | Daily oil prices (Ecuador is an oil-dependent economy) |
+| `holidays_events.csv` | 350 | National, regional, and local holidays with transfer flags |
+| `transactions.csv` | 83,488 | Daily store transaction counts |
+| `sample_submission.csv` | 3.37M | Submission format template |
+
+All files are ingested into a Unity Catalog Volume (`workspace.default.favorita_raw`) and loaded into Delta bronze tables via Spark.
+
+---
+
 ## Data Engineering
 
 ### Medallion Architecture
