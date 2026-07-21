@@ -147,9 +147,9 @@ This was the insight behind using a **log1p target transform** — compressing t
 
 ## Modelling
 
-All models trained on 2017 data with a temporal split:
+All models trained on 2017 data only (23.8M rows filtered from 125M) with a temporal split:
 - **Train:** 2017-01-01 → 2017-07-30
-- **Validation:** 2017-07-31 → 2017-08-15
+- **Validation:** 2017-07-31 → 2017-08-15 
 - **Target:** `log1p(unit_sales)` — reversed with `expm1` at inference
 
 ### Champion — LightGBM
